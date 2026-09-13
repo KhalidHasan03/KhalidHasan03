@@ -1,10 +1,11 @@
 # Khalid Hasan Shafi
-khalidhasan03 / README.md
+Welcome to khalidhasan03 / README.md
 
 ## Hey! Nice to see you.
 
-Welcome to my page!  
-I'm **Khalid Hasan Shafi**, a **Laravel Backend Developer** from 🇧🇩 **Bangladesh**, passionate about building scalable web applications, secure REST APIs, and modern management systems using Laravel, React, and MySQL.
+I'm **Khalid Hasan Shafi**, a **Laravel Backend Developer** focused on building reliable web applications, REST APIs and business management systems.
+I work primarily with PHP and Laravel while also building modern frontend experiences with React, TypeScript, Blade and Tailwind CSS.
+
 
 ### 🛠 Tech Stack
 
