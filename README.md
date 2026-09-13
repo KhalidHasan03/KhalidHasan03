@@ -28,51 +28,6 @@ I'm **Khalid Hasan Shafi**, a **Laravel Backend Developer** from 🇧🇩 **Bang
 
 ---
 
-## 🚀 Open Source Projects
-
-### 🏫 [DIU Hall-2 Management Portal](https://github.com/KhalidHasan03/DIU-hall-2-portal)
-
-A modern hostel management platform designed for Dhaka International University Hall-2. The system streamlines meal booking, attendance tracking, expense calculation, automated meal-rate generation, billing, payment management, notices, and analytics through a secure role-based architecture. Built with Laravel, React, TypeScript, Tailwind CSS, and MySQL to provide a scalable and user-friendly digital solution for students and hall administrators.
-###  [Learn & Practice with AI](https://github.com/KhalidHasan03/learn_with_AI)
-An AI-powered learning platform that adapts to you. Get personalized courses, AI tutoring with voice interaction, smart notes, and interactive quizzes.
-### 🌿 [Greenora E-commerce](https://github.com/KhalidHasan03/greenora_ecom)
-Modern Laravel-based Multi-vendor eCommerce application with clean UI and product management features. 
-###  [Inventory Management System](https://github.com/KhalidHasan03/inventory_management_system)
-A smart inventory management solution built with Laravel for handling products, stock, and sales.
-###  [Laravel MultiVendor Ecommerce](https://github.com/KhalidHasan03/laravel-multiVendor-ecommerce)
-Multi-vendor eCommerce platform where multiple sellers can manage their own products and stores.
-### 🤖 [Ai Education Platform](https://github.com/KhalidHasan03/Ai_education)
-AI-powered learning platform built with Laravel for smart education and student progress tracking.
-### 💬 [Java Client Server Chat](https://github.com/KhalidHasan03/java-client-server-chat)
-Real-time client-server chat application developed using Java socket programming.
-### [Candle Shop](https://github.com/KhalidHasan03/Candle-shop)
-Simple and elegant online candle shop website with responsive design.
-### [Portfolio Website](https://github.com/KhalidHasan03/portfolio.github.io)
-Personal portfolio website showcasing projects, skills, and developer journey.
-
----
-
-## My latest posts
-
-> *I'm currently focusing on building awesome Laravel applications. Blog posts coming soon!*
-
-- **  Coming Soon:** Building Scalable REST APIs with Laravel  
-  *A comprehensive guide to API development best practices*
-
-- **  Coming Soon:** Laravel vs Other PHP Frameworks  
-  *Why Laravel dominates the PHP ecosystem*
-
-- **  Coming Soon:** Optimizing MySQL Queries for Laravel Applications  
-  *Performance tuning techniques you need to know*
-
-- **  Coming Soon:** Implementing JWT Authentication in Laravel  
-  *Secure your APIs the right way*
-
-- ** Coming Soon:** How AI is Changing Backend Development  
-  *Leveraging AI tools to write better PHP code*
-
----
-
 ## Where to find me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhalidHasan03)
@@ -93,11 +48,7 @@ Personal portfolio website showcasing projects, skills, and developer journey.
 
 ---
 
-> **This README file is generated regularly!**  
 > *Last refresh: Wednesday, 26 May 2026, 16:30 BST*  
-> [Create your own like this!](https://github.com/KhalidHasan03)
-
----
 
 ### 📌 Pinned Repositories
 
@@ -126,11 +77,6 @@ Personal portfolio website showcasing projects, skills, and developer journey.
 
 ---
 
-### 🏆 GitHub Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=KhalidHasan03&theme=tokyonight&no-frame=true&row=1&column=6)
-
----
 
 ### 👀 Profile Views
 
