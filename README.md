@@ -65,7 +65,6 @@ I'm **Khalid Hasan Shafi**, a **Laravel Backend Developer** from 🇧🇩 **Bang
 | **[Learn & Practice with AI](https://github.com/KhalidHasan03/learn_with_AI)** | An AI-powered learning platform that adapts to you. Get personalized courses, AI tutoring with voice interaction, smart notes, and interactive quizzes. | PHP | 4 |
 | **[Ai Education Platform](https://github.com/KhalidHasan03/Ai_education)** | AI-powered learning platform built with Laravel for smart education and student progress tracking | PHP | 4.5 |
 | **[inventory_management_system](https://github.com/KhalidHasan03/inventory_management_system)** | Web-based Inventory Management System including POS system | PHP | 4.5 |
-
 | **[java-client-server-chat](https://github.com/KhalidHasan03/java-client-server-chat)** | Console-based chat project for real-time user communication | Java | 4.5 |
 
 </div>
@@ -75,8 +74,6 @@ I'm **Khalid Hasan Shafi**, a **Laravel Backend Developer** from 🇧🇩 **Bang
 ### 📊 GitHub Stats
 
 ![Khalid's GitHub stats](https://github-readme-stats.vercel.app/api?username=KhalidHasan03&show_icons=true&theme=tokyonight&hide_border=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=KhalidHasan03&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KhalidHasan03&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
