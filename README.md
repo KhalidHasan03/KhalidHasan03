@@ -57,13 +57,16 @@ I'm **Khalid Hasan Shafi**, a **Laravel Backend Developer** from 🇧🇩 **Bang
 | Repository | Description | Language | ⭐ Stars |
 |------------|-------------|----------|----------|
 | **[DIU-hall-2-portal](https://github.com/KhalidHasan03/DIU-hall-2-portal)** | Complete Hostel Meal & Expense Management System with RBAC, meal booking, attendance, billing, payments and reporting | PHP | 5 |
-| **[Learn & Practice with AI](https://github.com/KhalidHasan03/learn_with_AI)** | An AI-powered learning platform that adapts to you. Get personalized courses, AI tutoring with voice interaction, smart notes, and interactive quizzes. | PHP | 5 |
-| **[greenora_ecom](https://github.com/KhalidHasan03/greenora_ecom)** | Modern multi-Seller eCommerce system built with Laravel and PHP | PHP | 4 |
+| **[Training Institute Management System](https://github.com/KhalidHasan03/training-institute)** | A modern Role-based Training Institute Management System that combines Learning Management System (LMS) and Enterprise Resource Planning (ERP) capabilities into a single centralized platform. | PHP | 5 |
+| **[CPT & OMS](https://github.com/KhalidHasan03/Cancer-Patient-Treatment-Oncology-Management-System-CPT-OMS-)** | CPT & OMS (Cancer Patient Treatment & Oncology Management System) | PHP | 4.5 |
+| **[greenora_ecom](https://github.com/KhalidHasan03/greenora_ecom)** | Modern multi-Seller eCommerce system built with Laravel and PHP | PHP | 4.5 |
+| **[Smart serial & queue for modern clinics](https://github.com/KhalidHasan03/Smart-queue-management)** | A scalable Laravel-based queue and serial management platform for clinics, hospitals, diagnostic centers, and service-based organizations, enabling digital token management, counter operations | PHP | 4 |
+| **[Income & Expense Tracker](https://github.com/KhalidHasan03/Income-Expense-Tracker)** | Modern role‑based income & expense tracker with daily, monthly, and yearly records for streamlined financial management. | PHP | 5 |
+| **[Learn & Practice with AI](https://github.com/KhalidHasan03/learn_with_AI)** | An AI-powered learning platform that adapts to you. Get personalized courses, AI tutoring with voice interaction, smart notes, and interactive quizzes. | PHP | 4 |
 | **[Ai Education Platform](https://github.com/KhalidHasan03/Ai_education)** | AI-powered learning platform built with Laravel for smart education and student progress tracking | PHP | 4.5 |
 | **[inventory_management_system](https://github.com/KhalidHasan03/inventory_management_system)** | Web-based Inventory Management System including POS system | PHP | 4.5 |
-| **[laravel-multiVendor-ecommerce](https://github.com/KhalidHasan03/laravel-multiVendor-ecommerce)** | Full-featured Multi-Vendor Ecommerce system with role dashboards | PHP | 3.5 |
-| **[java-client-server-chat](https://github.com/KhalidHasan03/java-client-server-chat)** | Console-based chat project for real-time user communication | Java | 5 |
-| **[Candle-shop](https://github.com/KhalidHasan03/Candle-shop)** | Example candle shop with user-friendly features | PHP | 5 |
+
+| **[java-client-server-chat](https://github.com/KhalidHasan03/java-client-server-chat)** | Console-based chat project for real-time user communication | Java | 4.5 |
 
 </div>
 
