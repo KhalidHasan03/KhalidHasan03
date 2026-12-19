@@ -42,13 +42,13 @@ I enjoy transforming complex business requirements into reliable, maintainable, 
 
 A selection of projects representing my engineering interests, technical capabilities, and practical problem-solving experience.
 
-### 1. [Barakah Budget](https://github.com/KhalidHasan03/barakah-budget)
+### 1. [QalbiQuran](https://github.com/KhalidHasan03/QalbiQuran)
 
-**A Modern Budgeting Platform — Active Development**
+**Quran Reading & Learning Platform**
 
-A budgeting product with a structured monorepo foundation, designed around modern application architecture and an organized development and deployment workflow.
+A modern Quran platform offering authentic Quranic text and audio, Bangla and English translations, personalized reading progress, daily streaks, bookmarks, and learning features.
 
-**Technologies:** Next.js · NestJS · TypeScript · Prisma · PostgreSQL · pnpm · Turborepo · Docker · Caddy
+**Technologies:** Laravel 12 · Filament 4 · React 19 · TypeScript · Tailwind CSS · Sanctum
 
 ### 2. [Digital Hospital Management System](https://github.com/KhalidHasan03/digital-hospital-management-system)
 
@@ -66,13 +66,13 @@ An AI agent platform featuring conversations, user-scoped memory, tool orchestra
 
 **Technologies:** Laravel 12 · React · TypeScript
 
-### 4. [QalbiQuran](https://github.com/KhalidHasan03/QalbiQuran)
+### 4. [Barakah Budget](https://github.com/KhalidHasan03/barakah-budget)
 
-**Quran Reading & Learning Platform**
+**A Modern Budgeting Platform — Active Development**
 
-A modern Quran platform offering authentic Quranic text and audio, Bangla and English translations, personalized reading progress, daily streaks, bookmarks, and learning features.
+A budgeting product with a structured monorepo foundation, designed around modern application architecture and an organized development and deployment workflow.
 
-**Technologies:** Laravel 12 · Filament 4 · React 19 · TypeScript · Tailwind CSS · Sanctum
+**Technologies:** Next.js · NestJS · TypeScript · Prisma · PostgreSQL · pnpm · Turborepo · Docker · Caddy
 
 ### 5. [WayMate](https://github.com/KhalidHasan03/WayMate)
 
